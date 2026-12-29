@@ -243,6 +243,10 @@ A classification project analyzing NYPD shooting incident data to predict fatali
 
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sunny-tomar79&bg_color=07111F&color=00E5C3&line=38BDF8&point=FFB86B&area=true&hide_border=true"/>
 
+<br/><br/>
+
+<img width="100%" src="https://raw.githubusercontent.com/sunny-tomar79/sunny-tomar79/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
+
 </div>
 
 ---
