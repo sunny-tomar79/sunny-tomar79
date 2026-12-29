@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:07111F,45:075985,100:00E5C3&text=SUNNY%20TOMAR&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=TURNING%20DATA%20INTO%20DECISIONS&descAlignY=59&descSize=17&animation=twinkling" />
@@ -231,19 +230,13 @@ A classification project analyzing NYPD shooting incident data to predict fatali
 
 <div align="center">
 
-<!-- 3D Contribution Skyline (Streak stats se pehle) -->
+<!-- 3D Contribution Skyline -->
 <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Skyline" />
 
 <br/><br/>
 
 <!-- Streak Stats -->
 <img width="75%" src="https://streak-stats.demolab.com?user=sunny-tomar79&hide_border=true&background=07111F&ring=00E5C3&fire=FFB86B&currStreakLabel=00E5C3&sideLabels=38BDF8&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
-
-<br/><br/>
-
-<!-- GitHub Stats & Top Languages -->
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sunny-tomar79&show_icons=true&hide_border=true&bg_color=07111F&title_color=00E5C3&icon_color=38BDF8&text_color=E2E8F0&include_all_commits=true"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunny-tomar79&layout=compact&hide_border=true&bg_color=07111F&title_color=00E5C3&text_color=E2E8F0"/>
 
 <br/><br/>
 
