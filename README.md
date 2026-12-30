@@ -18,6 +18,9 @@
 
 <br/><br/>
 
+<a href="https://sunnytomar-portfolio.vercel.app" target="_blank">
+<img src="https://img.shields.io/badge/PORTFOLIO-075985?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 <a href="https://www.linkedin.com/in/sunnytomar27">
 <img src="https://img.shields.io/badge/LINKEDIN-00A0DC?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -87,7 +90,8 @@ My work and learning span data analytics, predictive modelling and applied artif
 ### Python Data Ecosystem
 
 <p>
-<img src="https://skillicons.dev/icons?i=numpy" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
 </p>
 
 `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Plotly` · `SciPy` · `Jupyter Notebook` · `R Notebook`
@@ -104,7 +108,9 @@ My work and learning span data analytics, predictive modelling and applied artif
 ### Deep Learning & Artificial Intelligence
 
 <p>
-<img src="https://skillicons.dev/icons?i=tensorflow,keras,pytorch" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="48" height="48" alt="TensorFlow" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" width="48" height="48" alt="Keras" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="48" height="48" alt="PyTorch" />
 </p>
 
 `Neural Networks` · `CNN` · `RNN` · `Deep Learning` · `Natural Language Processing` · `Text Processing` · `Generative AI`
@@ -270,6 +276,10 @@ A classification project analyzing NYPD shooting incident data to predict fatali
 **Interested in Data Science, Analytics, Machine Learning or research collaborations? Let's connect.**
 
 <br/>
+
+<a href="https://sunnytomar-portfolio.vercel.app" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Site-075985?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 <a href="https://www.linkedin.com/in/sunnytomar27">
 <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin"/>
